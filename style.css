@@ -1,0 +1,104 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.5 system-ui, sans-serif;
+  color: #202c29;
+  background: #eef4f1;
+}
+
+* { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+body { margin: 0; }
+
+main {
+  width: min(46rem, calc(100% - 2rem));
+  margin: clamp(1.5rem, 8vh, 4rem) auto;
+  padding: clamp(1rem, 5vw, 2.5rem);
+  border: 1px solid #d5e0da;
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 12px 36px #214c3610;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.65rem, 5vw, 2.35rem);
+  line-height: 1.2;
+}
+
+label { display: block; margin-bottom: .35rem; font-weight: 650; }
+
+.form-row, .filters, .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+input, button {
+  min-height: 2.65rem;
+  padding: .5rem .8rem;
+  border: 1px solid #acbdb4;
+  border-radius: .55rem;
+  font: inherit;
+}
+
+input { flex: 1 1 14rem; min-width: 0; }
+
+button { color: inherit; background: #fff; cursor: pointer; }
+
+button:hover { background: #eaf3ed; }
+
+button:focus-visible, input:focus-visible {
+  outline: 2px solid #16664c;
+  outline-offset: 2px;
+}
+
+.primary, .filters button[aria-pressed="true"] {
+  border-color: #145740;
+  background: #145740;
+  color: #fff;
+}
+
+.primary:hover, .filters button[aria-pressed="true"]:hover { background: #0e4532; }
+
+.filters { margin: 1.35rem 0 1rem; }
+
+ul {
+  display: grid;
+  gap: .65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .65rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: .85rem;
+  border: 1px solid #d5e0da;
+  border-radius: .65rem;
+  background: #f7faf8;
+}
+
+.entry-info { flex: 1 1 9rem; min-width: 0; }
+
+.entry-title { display: block; overflow-wrap: anywhere; }
+
+.entry-status { color: #42584f; font-size: .875rem; }
+
+.actions button { min-height: 2.35rem; font-size: .875rem; }
+
+.delete { color: #8a3023; }
+
+.feedback, #empty {
+  margin: .7rem 0 0;
+  padding: .65rem .8rem;
+  border-radius: .5rem;
+  background: #eef4f1;
+}
+
+.feedback { color: #7d3326; background: #fff1e9; }

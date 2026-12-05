@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Список для чтения</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Список для чтения</h1>
+    <form id="entry-form">
+      <label for="title">Название</label>
+      <div class="form-row">
+        <input id="title" type="text" placeholder="Например, Мастер и Маргарита" autocomplete="off">
+        <button class="primary" type="submit">Добавить</button>
+      </div>
+      <p class="feedback" id="input-error" role="alert" hidden>Введите название.</p>
+    </form>
+    <p class="feedback" id="storage-warning" role="alert" hidden></p>
+    <div class="filters" role="group" aria-label="Фильтр записей">
+      <button type="button" data-filter="all" aria-pressed="true">Все</button>
+      <button type="button" data-filter="unread" aria-pressed="false">К прочтению</button>
+      <button type="button" data-filter="read" aria-pressed="false">Прочитано</button>
+    </div>
+    <ul id="entries" aria-label="Записи"></ul>
+    <p id="empty" role="status" hidden></p>
+  </main>
+</body>
+</html>
